@@ -1,0 +1,2 @@
+# LangChain-lab
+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
