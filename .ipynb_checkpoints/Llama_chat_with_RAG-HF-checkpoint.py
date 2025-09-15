@@ -47,7 +47,7 @@ RETRIEVAL_TOKEN_BUDGET_DEFAULT = 40_000   # max tokens for retrieved context
 RESERVE_FOR_GEN_DEFAULT = 512             # leave room for the model's answer
 
 # Optional: use env var for gated models (e.g., Llama)
-HF_TOKEN = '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'#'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'
+HF_TOKEN = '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'
 
 
 # -----------------------------

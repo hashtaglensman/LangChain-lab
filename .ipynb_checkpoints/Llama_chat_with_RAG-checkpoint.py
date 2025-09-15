@@ -30,7 +30,7 @@ from langchain_core.prompts.chat import (
 # Config
 # -----------------------------
 FAQ_PATH = "faq.md"  # your custom dataset
-MODEL_PATH = expanduser("Models/llama-2-7b-chat.Q4_0.gguf")  # your llama.cpp gguf
+MODEL_PATH = expanduser("../Models/llama-2-7b-chat.Q4_0.gguf")  # your llama.cpp gguf
 TOP_K = 3  # number of chunks to retrieve per query
 CHUNK_SIZE = 400
 CHUNK_OVERLAP = 60

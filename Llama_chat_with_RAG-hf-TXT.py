@@ -43,8 +43,7 @@ GENERATION_RESERVE_TOKENS = 512          # leave room for the model to answer
 RETRIEVAL_TOKEN_BUDGET_DEFAULT = 40000  # budget just for retrieved chunks (adjust to your GPU/RAM)
 
 # HF_TOKEN = os.getenv("HUGGINGFACE_HUB_TOKEN", None)  # optional token for gated models
-HF_TOKEN = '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'#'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'
-
+HF_TOKEN = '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'
 # -----------------------------
 # Token utilities
 # -----------------------------
