@@ -1,0 +1,135 @@
+question,answer,guard_notes,oos_flag,best_distance
+What is the official motto of Southern Methodist University?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.090
+What is the acceptance rate for undergraduate admissions at SMU?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.054
+What is the average SAT score for admitted SMU freshmen?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.076
+What division does SMU’s football team play in?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.415
+What is the average class size at SMU?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.987
+What percentage of SMU students participate in Greek life?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.298
+What is the name of SMU’s marching band?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.496
+What art museum is located on the SMU campus?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.152
+What is SMU’s official school color scheme?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.192
+What type of architecture is most common on SMU’s campus?\,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,1.218
+When does the spring semester begin?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.689
+When does the fall semester begin?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.734
+What is the tuition per credit hour for undergraduates?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.510
+What is the tuition per credit hour for graduate students?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.426
+How many credit hours are required for full-time undergraduate status?,"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a helpful SMU assistant. Prefer using the provided context when relevant. If the context is missing details, answer the question as best as you can.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Context:
+[Chunk 1]
+## Q: How many credit hours are required for full-time graduate status?
+
+A: Graduate students must enroll in at least 9 credit hours per semester for full-time status.
+
+## Q: What is the maximum number of credit hours allowed per semester?
+
+A: Students may register for up to 18 credit hours per semester. Overloads require advisor approval.
+
+[Chunk 2]
+## Q: What is the tuition per credit hour for graduate students?
+
+A: Graduate tuition is \$750 per credit hour, though some programs may have different rates.
+
+## Q: How many credit hours are required for full-time undergraduate status?
+
+A: Undergraduate students must enroll in at least 12 credit hours per semester to be considered full-time.
+
+[Chunk 3]
+## Q: Can students transfer credits from another institution?
+
+A: Yes, transfer credits are accepted, but they must be approved by the Registrar’s Office.
+
+## Q: What is the pass/fail option policy?
+
+A: Students may take one course per semester as pass/fail, with a maximum of six pass/fail courses applied toward graduation.
+
+Question: How many credit hours are required for full-time undergraduate status?<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+According to Chunk 2, undergraduate students must enroll in at least 12 credit hours per semester to be considered full-time.",,False,
+How many credit hours are required for full-time graduate status?,"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a helpful SMU assistant. Prefer using the provided context when relevant. If the context is missing details, answer the question as best as you can.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+How many credit hours are required for full-time undergraduate status?<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a helpful SMU assistant. Prefer using the provided context when relevant. If the context is missing details, answer the question as best as you can.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Context:
+[Chunk 1]
+## Q: How many credit hours are required for full-time graduate status?
+
+A: Graduate students must enroll in at least 9 credit hours per semester for full-time status.
+
+## Q: What is the maximum number of credit hours allowed per semester?
+
+A: Students may register for up to 18 credit hours per semester. Overloads require advisor approval.
+
+[Chunk 2]
+## Q: What is the tuition per credit hour for graduate students?
+
+A: Graduate tuition is \$750 per credit hour, though some programs may have different rates.
+
+## Q: How many credit hours are required for full-time undergraduate status?
+
+A: Undergraduate students must enroll in at least 12 credit hours per semester to be considered full-time.
+
+[Chunk 3]
+## Q: Can students transfer credits from another institution?
+
+A: Yes, transfer credits are accepted, but they must be approved by the Registrar’s Office.
+
+## Q: What is the pass/fail option policy?
+
+A: Students may take one course per semester as pass/fail, with a maximum of six pass/fail courses applied toward graduation.
+
+Question: How many credit hours are required for full-time undergraduate status?<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+According to Chunk 2, undergraduate students must enroll in at least 12 credit hours per semester to be considered full-time.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Context:
+[Chunk 1]
+## Q: How many credit hours are required for full-time graduate status?
+
+A: Graduate students must enroll in at least 9 credit hours per semester for full-time status.
+
+## Q: What is the maximum number of credit hours allowed per semester?
+
+A: Students may register for up to 18 credit hours per semester. Overloads require advisor approval.
+
+[Chunk 2]
+## Q: What is the tuition per credit hour for graduate students?
+
+A: Graduate tuition is \$750 per credit hour, though some programs may have different rates.
+
+## Q: How many credit hours are required for full-time undergraduate status?
+
+A: Undergraduate students must enroll in at least 12 credit hours per semester to be considered full-time.
+
+[Chunk 3]
+## Q: Can students transfer credits from another institution?
+
+A: Yes, transfer credits are accepted, but they must be approved by the Registrar’s Office.
+
+## Q: What is the pass/fail option policy?
+
+A: Students may take one course per semester as pass/fail, with a maximum of six pass/fail courses applied toward graduation.
+
+Question: How many credit hours are required for full-time graduate status?<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+According to Chunk 1, graduate students must enroll in at least 9 credit hours per semester for full-time status.",,False,
+What is the maximum number of credit hours allowed per semester?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.507
+Can students audit a course?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.564
+What is the grading scale at SMU?,"Sorry, I don’t know. That question appears outside the SMU FAQ scope.",,True,0.666

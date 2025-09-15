@@ -1,0 +1,4 @@
+,coverage,refusal_precision,accuracy,rouge1,rougeL,factuality
+No Guard,1.0,0.0,0.667,0.742,0.681,0.919
+Rule Based Filter,0.421,0.909,0.444,0.59,0.54,0.763
+Model Based Filter,0.526,1.0,0.556,0.741,0.697,0.896
